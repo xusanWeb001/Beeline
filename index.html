@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beeline</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="header">
+
+        <div class="container">
+
+            <div class="header_inner topbar">
+                <a href="#">Jismoniy shaxs</a>
+                <span class="topbar-sep">|</span>
+                <a href="#">Yuridik shaxs</a>
+            </div>
+
+            <div class="header_inner navbar">
+
+                <a href="./index.html" class="logo">
+                    <img src="./images/Link → Beeline.svg" alt="">
+                </a>
+
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a class="nav__link" href="#">Tarif Rejalar ▾</a>
+                        <div class="nav__dropdown">
+                            <a href="#">Oylik tariflar</a>
+                            <a href="#">Kunlik tariflar</a>
+                            <a href="#">Yillik tariflar</a>
+                            <a href="#">Soatlik tariflar</a>
+                        </div>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="#">Oila Tariflari ▾</a>
+                        <div class="nav__dropdown">
+                            <a href="#">Oila Plus</a>
+                            <a href="#">Oila Max</a>
+                            <a href="#">Bolalar tarifi</a>
+                        </div>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="#">Internet-Paketlar ▾</a>
+                        <div class="nav__dropdown">
+                            <a href="#">1 GB — 5 000 so'm</a>
+                            <a href="#">5 GB — 20 000 so'm</a>
+                            <a href="#">Cheksiz internet</a>
+                            <a href="#">Tungi paket</a>
+                        </div>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="#">Xizmatlar ▾</a>
+                        <div class="nav__dropdown">
+                            <a href="#">Call Center</a>
+                            <a href="#">SMS xizmatlar</a>
+                            <a href="#">Raqam bloklash</a>
+                        </div>
+                    </li>
+                    <li class="nav__item"><a class="nav__link" href="#">Rouming</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#">Beeline Club</a></li>
+                    <li class="nav__item">
+                        <a class="nav__link" href="#">Smartfonlar <span class="nav__badge">NEW</span></a>
+                    </li>
+                    <li class="nav__item"><a class="nav__link" href="#">Aviachiptalar</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#">Yangiliklar</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#">Aksiyalar</a></li>
+                </ul>
+
+                <div class="nav__right">
+
+                    <button class="btn-lang">
+                        <svg class="flag" viewBox="0 0 20 13" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="20" height="4.33" fill="#1EB8E0" />
+                            <rect y="4.33" width="20" height="4.34" fill="#F5F5F5" />
+                            <rect y="8.67" width="20" height="4.33" fill="#43A843" />
+                            <rect y="4.1" width="20" height="0.9" fill="#E63946" />
+                            <rect y="8.5" width="20" height="0.9" fill="#E63946" />
+                        </svg>
+                        O'ZB ▾
+                    </button>
+
+                    <div class="toggle-wrap">
+                        <span class="toggle-icon sun">☀️</span>
+                        <div class="toggle-track" id="themeToggle" role="switch" aria-checked="false" tabindex="0">
+                            <div class="toggle-thumb"></div>
+                        </div>
+                        <span class="toggle-icon moon">🌙</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="hero">
+        <div class="container">
+            <div class="slider">
+
+                <div class="slide active">
+                    <img src="./images/Section.png" alt="">
+                </div>
+
+                <div class="slide">
+                    <img src="./images/beeline karusel.jpg" alt="">
+                </div>
+
+                <div class="slide">
+                    <img src="./images/beeline karusel -2.jpg" alt="">
+                </div>
+
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+
+            </div>
+        </div>
+    </section>
+    <section class="card">
+        <div class="container">
+
+            <div class="card_inner">
+
+                <div class="left">
+
+                    <h1>Yangi raqam toping</h1>
+
+                    <div class="input-row">
+
+                        <div class="country-code">
+                            +998
+                        </div>
+
+                        <div class="operator-select">
+                            <select id="operator">
+                                <option value="90">90</option>
+                                <option value="91">91</option>
+                                <option value="93">93</option>
+                                <option value="94">94</option>
+                                <option value="95">95</option>
+                                <option value="97">97</option>
+                                <option value="98">98</option>
+                                <option value="99">99</option>
+                                <option value="33">33</option>
+                                <option value="50">50</option>
+                                <option value="55">55</option>
+                                <option value="70">70</option>
+                                <option value="71">71</option>
+                                <option value="77">77</option>
+                                <option value="78">78</option>
+                                <option value="88">88</option>
+                            </select>
+                        </div>
+
+                        <!-- XXX -->
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+
+                        <span class="sep">-</span>
+
+                        <!-- XX -->
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+
+                        <span class="sep">-</span>
+
+                        <!-- XX -->
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+                        <input class="digit-box" maxlength="1" type="text" placeholder="X">
+
+                        <button class="search-btn" id="searchBtn">
+                            Topish
+                        </button>
+
+                    </div>
+
+                    <!-- NATIJA -->
+                    <div class="result-area" id="resultArea">
+
+                        <div class="result-placeholder">
+                            Istalgan raqamni kiriting va qidiruvni boshlang
+                        </div>
+
+                    </div>
+
+                    <button class="see-all" id="seeAllBtn">
+                        Hammasini ko'rish →
+                    </button>
+
+                </div>
+
+                <div class="right">
+
+                    <img src="./images/Picture.svg" alt="Beeline Number Search">
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="balans">
+        <div class="container">
+            <div class="balans__inner">
+                <ul class="balans__inner__list">
+                    <li class="balans__inner__list__item">
+                        <h2 class="balans__inner__list__item__title">
+                            Raqamingiz bilan <br>
+                            Beelinega o'ting
+                        </h2>
+                        <a class="balans__inner__list__item__link" href="#">
+                            Batafsil
+                        </a>
+                        <img src="./images/Container.svg" width="372px" height="242" alt="location location.png">
+                    </li>
+                    <li class="balans__inner__list__item">
+                        <h2 class="balans__inner__list__item__title">
+                            Raqamingiz bilan <br>
+                            Beelinega o'ting
+                        </h2>
+                        <a class="balans__inner__list__item__link" href="#">
+                            Batafsil
+                        </a>
+                        <img src="./images/d563e76b3ed7aa3bcfa6c5f3f2a79e4fe9f62ca5.png" width="372px" height="242"
+                            alt="location location.png">
+                    </li>
+                    <li class="balans__inner__list__item">
+                        <h2 class="balans__inner__list__item__title">
+                            Raqamingiz bilan <br>
+                            Beelinega o'ting
+                        </h2>
+                        <a class="balans__inner__list__item__link" href="#">
+                            Batafsil
+                        </a>
+                        <img src="./images/c503cfbbe5e91abac58701ef6b431752d0b084af.png" width="372px" height="242"
+                            alt="location location.png">
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="paket">
+        <div class="container">
+            <div class="paket_inner">
+                <h2 class="paket_inner_title">Internet paketlar</h2>
+                <ul class="paket_inner_list">
+                    <li class="paket_inner_list_item">
+                        <div class="paket-chap">
+                            <div class="muddati">30 kunlik Internet to'plami</div>
+                            <div class="trafik">150 GB</div>
+                            <div class="bonus">
+                                <span class="bonus-hajm">+ 75 gb</span>
+                                <span class="bonus-matn">YouTube bonusi</span>
+                            </div>
+                            <a href="#" class="batafsil">Batafsil</a>
+                        </div>
+
+                        <div class="paket-ong">
+                            <div class="narx-bloki">
+                                <span class="narx">150 000</span>
+                                <span class="valyuta">so'm</span>
+                            </div>
+                            <button class="ulash-tugma">Ulash</button>
+                        </div>
+                    </li>
+                    <li class="paket_inner_list_item">
+                        <div class="paket-chap">
+                            <div class="muddati">30 kunlik Internet to'plami</div>
+                            <div class="trafik">50 GB</div>
+                            <div class="bonus">
+                                <span class="bonus-hajm">+ 25 gb</span>
+                                <span class="bonus-matn">YouTube bonusi</span>
+                            </div>
+                            <a href="#" class="batafsil">Batafsil</a>
+                        </div>
+
+                        <div class="paket-ong">
+                            <div class="narx-bloki">
+                                <span class="narx">100 000 </span>
+                                <span class="valyuta">so'm</span>
+                            </div>
+                            <button class="ulash-tugma">Ulash</button>
+                        </div>
+                    </li>
+                    <li class="paket_inner_list_item">
+                        <div class="paket-chap">
+                            <div class="muddati">30 kunlik Internet to'plami</div>
+                            <div class="trafik">20 GB</div>
+                            <div class="bonus">
+                                <span class="bonus-hajm">+ 10 gb </span>
+                                <span class="bonus-matn">YouTube bonusi</span>
+                            </div>
+                            <a href="#" class="batafsil">Batafsil</a>
+                        </div>
+
+                        <div class="paket-ong">
+                            <div class="narx-bloki">
+                                <span class="narx">70 000 </span>
+                                <span class="valyuta">so'm</span>
+                            </div>
+                            <button class="ulash-tugma">Ulash</button>
+                        </div>
+                    </li>
+                    <li class="paket_inner_list_item">
+                        <div class="paket-chap">
+                            <div class="muddati">30 kunlik Internet to'plami</div>
+                            <div class="trafik">10 GB</div>
+                            <div class="bonus">
+                                <span class="bonus-hajm">+ 5 gb </span>
+                                <span class="bonus-matn">YouTube bonusi</span>
+                            </div>
+                            <a href="#" class="batafsil">Batafsil</a>
+                        </div>
+
+                        <div class="paket-ong">
+                            <div class="narx-bloki">
+                                <span class="narx">50 000 </span>
+                                <span class="valyuta">so'm</span>
+                            </div>
+                            <button class="ulash-tugma">Ulash</button>
+                        </div>
+                    </li>
+                    <li class="paket_inner_list_item">
+                        <div class="paket-chap">
+                            <div class="muddati">30 kunlik Internet to'plami</div>
+                            <div class="trafik">7 GB</div>
+                            <div class="bonus">
+                                <span class="bonus-hajm">7 kun</span>
+                                <span class="bonus-matn">YouTube bonusi</span>
+                            </div>
+                            <a href="#" class="batafsil">Batafsil</a>
+                        </div>
+
+                        <div class="paket-ong">
+                            <div class="narx-bloki">
+                                <span class="narx">30 000</span>
+                                <span class="valyuta">so'm</span>
+                            </div>
+                            <button class="ulash-tugma">Ulash</button>
+                        </div>
+                    </li>
+                    <li class="paket_inner_list_item">
+                        <div class="paket-chap">
+                            <div class="muddati">30 kunlik Internet to'plami</div>
+                            <div class="trafik">4 GB</div>
+                            <div class="bonus">
+                                <span class="bonus-hajm">Kun</span>
+                                <span class="bonus-matn">YouTube bonusi</span>
+                            </div>
+                            <a href="#" class="batafsil">Batafsil</a>
+                        </div>
+
+                        <div class="paket-ong">
+                            <div class="narx-bloki">
+                                <span class="narx">10 000 </span>
+                                <span class="valyuta">so'm</span>
+                            </div>
+                            <button class="ulash-tugma">Ulash</button>
+                        </div>
+                    </li>
+
+                </ul>
+
+
+            </div>
+        </div>
+    </section>
+    <section class="services-section">
+
+        <div class="services-header">
+            <div class="services-title">
+                <h2>Xizmatlar va servislar</h2>
+                <button class="title-arrow">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="services-nav">
+                <button class="slider-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="nav-item active">Ommabop</button>
+                <button class="nav-item">Internet va qo'ng'iroqlar</button>
+                <button class="nav-item">Raqamli xizmatlar</button>
+                <button class="nav-item">Rouming</button>
+                <button class="nav-item">Maxsus takliflarimiz</button>
+                <button class="nav-item">Sms xabarlari</button>
+                <button class="nav-item">Arxiv</button>
+                <button class="slider-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="row-card hambi">
+                <div class="card-content">
+                    <h3>hambi</h3>
+                    <p>Hayot uchun zarur bo'lgan hamma narsa bir joyda</p>
+                    <button class="btn-outline">O'tish</button>
+                </div>
+                <div class="card-image">
+                    <img src="https://picsum.photos/300/220?random=1" alt="Hambi">
+                </div>
+            </div>
+
+            <div class="row-card kinom">
+                <div class="card-content">
+                    <h3>KINOM</h3>
+                    <p>KINO? TV? SPORT? Hammasi bir joyda shinam platformada</p>
+                    <button class="btn-outline">Batafsil</button>
+                </div>
+                <div class="card-image">
+                    <img src="https://picsum.photos/300/220?random=2" alt="Kinom">
+                </div>
+            </div>
+
+            <div class="row-card wowifi">
+                <div class="card-content">
+                    <h3>WoWifi</h3>
+                    <p>Mobil aloqa orqali eng sifatli qo'ng'iroqlar</p>
+                    <button class="btn-outline">Batafsil</button>
+                </div>
+                <div class="card-image">
+                    <img src="https://picsum.photos/300/220?random=3" alt="Wowifi">
+                </div>
+            </div>
+
+            <div class="row-card setanta">
+                <div class="card-content">
+                    <h3>Setanta Sports</h3>
+                    <p>Eng qizg'in sport translatsiyalari jonli efirda</p>
+                    <button class="btn-outline">Ko'rish</button>
+                </div>
+                <div class="card-image">
+                    <img src="https://picsum.photos/300/220?random=4" alt="Setanta">
+                </div>
+            </div>
+
+            <div class="row-card anti">
+                <div class="card-content">
+                    <h3>Antispufing</h3>
+                    <p>Kiber firibgarliklardan ishonchli himoyalanish tizimi</p>
+                    <button class="btn-outline">Ko'rish</button>
+                </div>
+                <div class="card-image">
+                    <img src="https://picsum.photos/300/220?random=5" alt="Antispufing">
+                </div>
+            </div>
+
+            <div class="row-card number">
+                <div class="card-content">
+                    <h3>Raqamni tanlash</h3>
+                    <p>O'zingizga mos va chiroyli raqamlarni oson tanlang</p>
+                    <button class="btn-outline">Tanlash</button>
+                </div>
+                <div class="card-image">
+                    <img src="https://picsum.photos/300/220?random=6" alt="Raqam tanlash">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="more-actions">
+            <button class="btn-more">Ko'proq ko'rsatish</button>
+        </div>
+
+    </section>
+    <section class="phones">
+        <div class="container">
+            <h2 class="phones_title">Smartfonlar</h2>
+
+            <div class="phone-cards">
+
+                <div class="phone-card">
+                    <img src="./images/2b80a822bfde2de8d9c4cc7134a651556a54d7b1.png">
+                    <h4>Samsung Galaxy A06</h4>
+                    <p>1 807 000 so‘m</p>
+                    <button>Xarid qilish</button>
+                </div>
+
+                <div class="phone-card">
+                    <img src="./images/c0fb9053ae10faa1cb90f2e25382112a10a70fcc.png">
+                    <h4>Samsung Galaxy A16</h4>
+                    <p>2 215 000 so‘m</p>
+                    <button>Xarid qilish</button>
+                </div>
+                <div class="phone-card">
+                    <img src="./images/2b80a822bfde2de8d9c4cc7134a651556a54d7b1.png">
+                    <h4>Samsung Galaxy A16</h4>
+                    <p>2 215 000 so‘m</p>
+                    <button>Xarid qilish</button>
+                </div>
+                <div class="phone-card">
+                    <img src="./images/c0fb9053ae10faa1cb90f2e25382112a10a70fcc.png">
+                    <h4>Samsung Galaxy A16</h4>
+                    <p>2 215 000 so‘m</p>
+                    <button>Xarid qilish</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="news-section">
+
+        <div class="news-header">
+            <h2>Xabardor bo'ling</h2>
+            <button class="title-arrow">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="news-grid">
+
+            <div class="news-card">
+                <div class="card-top-row">
+                    <div class="card-badges">
+                        <span class="badge-date">24 noyabr</span>
+                        <span class="badge-tag">Xabarlar</span>
+                    </div>
+                    <div class="card-image">
+                        <img src="https://picsum.photos/300/180?random=11" alt="5G Roaming">
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Endi 5G internetdan dunyoning 25 ta davlati roamingid...</h3>
+                    <p>Beeline roamingda taqdim etilayotgan xizmatlarni kengaytirishda davom etadi va sizga hozirda
+                        dunyoning 25 ta mamlakatida ishga tushirilgan 5G yuqori tezlikdagi mobil internet xizmati
+                        haqida...</p>
+                </div>
+
+                <div class="card-footer">
+                    <button class="btn-batafsil">Batafsil</button>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="card-top-row">
+                    <div class="card-badges">
+                        <span class="badge-date">21 noyabr</span>
+                        <span class="badge-tag">Xabarlar</span>
+                    </div>
+                    <div class="card-image">
+                        <div class="yellow-placeholder">
+                            <span>XABARLAR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Hurmatli mijozlar!</h3>
+                    <p>Shuni ma'lum qilamizki, 2025-yil 5-dekabr kuni qisqa raqam 4252 (SMS) yopiladi va ushbu raqam
+                        orqali taqdim etilayotgan xizmatlar to'xtatiladi.</p>
+                </div>
+
+                <div class="card-footer">
+                    <button class="btn-batafsil">Batafsil</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="news-bottom-bar">
+
+
+
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+            <div class="slider-arrows">
+                <button class="arrow-btn"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="arrow-btn"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+        </div>
+
+    </section>
+    <footer>
+        <div class="footer-top" id="footerTop">
+            <div class="container">
+                <div class="footer-top-inner">
+
+                    <!-- CONTACT COLUMN -->
+                    <div class="footer-contact">
+                        <p class="footer-contact-title">Kontaktlar va qo'llab-quvvatlash xizmati</p>
+
+                        <span class="contact-phone-primary">0611</span>
+                        <p class="contact-phone-primary-desc">Beeline abonentlari uchun</p>
+
+                        <span class="contact-phone-secondary">(90) 185-00-55</span>
+                        <p class="contact-phone-secondary-desc">Har qanday raqamlardan qo'ng'iroqlar
+                            uchun</p>
+
+                        <div class="contact-links">
+                            <a class="contact-link" href="mailto:0611@beeline.uz">
+                                <!-- instagram icon -->
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                                </svg>
+                                0611@beeline.uz
+                            </a>
+                            <a class="contact-link" href="#">
+                                <!-- message icon -->
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                </svg>
+                                Savol bering
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- KOMPANIYA HAQIDA -->
+                    <div class="footer-nav-col">
+                        <p class="footer-nav-col-title">Kompaniya haqida</p>
+                        <ul class="footer-nav-list">
+                            <li><a href="#">Bo'sh ish o'rinlari</a></li>
+                            <li><a href="#">Qanday diler bo'lish mumkin</a></li>
+                            <li><a href="#">Komplaens</a></li>
+                            <li><a href="#">Biz haqimizda</a></li>
+                            <li><a href="#">Ofislar</a></li>
+                            <li><a href="#">Bino sotilishi</a></li>
+                            <li><a href="#">Rahbariyat</a></li>
+                            <li><a href="#">Tenderlar</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- MOBIL ALOQA -->
+                    <div class="footer-nav-col">
+                        <p class="footer-nav-col-title">Mobil aloqa</p>
+                        <ul class="footer-nav-list">
+                            <li><a href="#">«Beeline» da 5G</a></li>
+                            <li><a href="#">Beeline dan 4G</a></li>
+                            <li><a href="#">Aksiyalar</a></li>
+                            <li><a href="#">Internet paketlar</a></li>
+                            <li><a href="#">Roaming</a></li>
+                            <li><a href="#">SIM-kartani mustaqil ulash</a></li>
+                            <li><a href="#">Xizmatlarni to'lash</a></li>
+                            <li><a href="#">Ofislar va qamrov</a></li>
+                            <li><a href="#">Tariflar</a></li>
+                            <li><a href="#">Xizmatlar</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- ILOVALAR VA XIZMATLAR -->
+                    <div class="footer-nav-col">
+                        <p class="footer-nav-col-title">Ilovalar va xizmatlar</p>
+                        <ul class="footer-nav-list">
+                            <li><a href="#">Beeline Musiqa va Radio</a></li>
+                            <li><a href="#">riitm</a></li>
+                            <li><a href="#">KINOM</a></li>
+                            <li><a href="#">Ma'lumotlar markazi</a></li>
+                            <li><a href="#">Ma'lumot va ko'ngilochar</a></li>
+                            <li><a href="#">Beepul to'lov xizmati</a></li>
+                            <li><a href="#">Beeline Club dasturi</a></li>
+                            <li><a href="#">Smartfonlar</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- YANGILIKLAR + SOCIAL -->
+                    <div class="footer-nav-col">
+                        <p class="footer-nav-col-title">Yangiliklar va manbalar</p>
+                        <ul class="footer-nav-list">
+                            <li><a href="#">Yangiliklar</a></li>
+                            <li><a href="#">Huquqiy hujjatlar</a></li>
+                            <li><a href="#">Telefon kodlari</a></li>
+                            <li><a href="#">Yordam</a></li>
+                        </ul>
+
+                        <p class="footer-social-title">Ijtimoiy tarmoqlardamiz</p>
+                        <div class="social-icons">
+                            <!-- Facebook -->
+                            <a class="social-icon" href="#" title="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                                </svg>
+                            </a>
+                            <!-- Instagram -->
+                            <a class="social-icon" href="#" title="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                                </svg>
+                            </a>
+                            <!-- Twitter/X -->
+                            <a class="social-icon" href="#" title="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                                </svg>
+                            </a>
+                            <!-- YouTube -->
+                            <a class="social-icon" href="#" title="YouTube">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12z" />
+                                </svg>
+                            </a>
+                            <!-- Telegram -->
+                            <a class="social-icon" href="#" title="Telegram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.088 14.46l-2.95-.924c-.641-.2-.654-.641.136-.953l11.57-4.461c.537-.194 1.006.131.718.126z" />
+                                </svg>
+                            </a>
+                            <!-- Odnoklassniki -->
+                            <a class="social-icon" href="#" title="Odnoklassniki">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 1C8.14 1 5 4.14 5 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.36 3.64a1 1 0 0 1-1.41 0L15 13.69a7.07 7.07 0 0 1-6 0l-1.95 1.95a1 1 0 0 1-1.41-1.41l1.95-1.95A7.07 7.07 0 0 1 11 8V6a1 1 0 0 1 2 0v2a7.07 7.07 0 0 1 3.41 4.28l1.95 1.95a1 1 0 0 1 0 1.41z" />
+                                </svg>
+                            </a>
+                            <!-- LinkedIn -->
+                            <a class="social-icon" href="#" title="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                                    <circle cx="4" cy="4" r="2" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ══════════════════════════════════════════
+       FOOTER BOTTOM
+  ══════════════════════════════════════════ -->
+        <div class="footer-bottom" id="footerBottom">
+            <div class="container">
+                <div class="footer-bottom-inner">
+
+                    <!-- Logo + cookie -->
+                    <div style="display:flex;flex-direction:column;gap:16px;">
+                        <a class="footer-logo" href="#">
+                            <img src="./images/Link → Beeline.svg" alt="">
+                        </a>
+
+                        <p class="footer-cookie">
+                            Bizning saytimizdan foydalanishda davom etar ekan, Siz Cookies fayllari va
+                            boshqa
+                            foydalanuvchi ma'lumotlarini qayta ishlashga rozilik berasiz, muvofiq
+                            <a href="#">Maxfiylik siyosati</a>.
+                        </p>
+                    </div>
+
+                    <div class="footer-app">
+                        <div class="footer-app-info">
+                            <p class="footer-app-title">Bizning ilova</p>
+                            <p class="footer-app-desc">Telefon kamerangizni QR-kodga qarating</p>
+                        </div>
+
+                        <img src="./images/Picture → Beeline.png" alt="">
+
+                        <div class="footer-store-btns">
+                            <a class="store-btn" href="#">
+
+                                Google play
+                            </a>
+                            <a class="store-btn" href="#">
+                                App store
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+    <script src="./js/hero.js"></script>
+    <script src="./js/card.js"></script>
+    <script src="./js/footer.js"></script>
+
+</body>
+
+</html>
